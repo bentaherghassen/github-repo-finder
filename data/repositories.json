@@ -7,9 +7,9 @@
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "html_url": "https://github.com/morluto/rea",
     "language": "TypeScript",
-    "stars": 492426,
-    "forks": 118776,
-    "open_issues": 1285,
+    "stars": 499709,
+    "forks": 119937,
+    "open_issues": 1144,
     "topics": [
       "agent-skills",
       "ai",
@@ -33,8 +33,8 @@
       "typescript"
     ],
     "created_at": "2026-04-14T00:51:32Z",
-    "updated_at": "2026-12-07T21:02:29Z",
-    "pushed_at": "2026-12-07T21:04:25Z",
+    "updated_at": "2026-12-15T04:08:09Z",
+    "pushed_at": "2026-12-15T03:58:34Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -52,9 +52,9 @@
     "description": "The agent that grows with you",
     "html_url": "https://github.com/NousResearch/hermes-agent",
     "language": "Python",
-    "stars": 268989,
-    "forks": 61377,
-    "open_issues": 54612,
+    "stars": 272396,
+    "forks": 62454,
+    "open_issues": 56330,
     "topics": [
       "ai",
       "ai-agent",
@@ -71,8 +71,8 @@
       "openai"
     ],
     "created_at": "2025-07-22T22:22:28Z",
-    "updated_at": "2026-12-07T21:01:58Z",
-    "pushed_at": "2026-12-07T21:04:26Z",
+    "updated_at": "2026-12-15T04:02:59Z",
+    "pushed_at": "2026-12-15T04:08:26Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -80,7 +80,7 @@
     "matched_topics": [
       "AI agents"
     ],
-    "quality_score": 85.86
+    "quality_score": 85.89
   },
   {
     "id": 10270250,
@@ -90,9 +90,9 @@
     "description": "The library for web and native user interfaces.",
     "html_url": "https://github.com/react/react",
     "language": "JavaScript",
-    "stars": 252503,
-    "forks": 52141,
-    "open_issues": 1721,
+    "stars": 252581,
+    "forks": 51915,
+    "open_issues": 1741,
     "topics": [
       "declarative",
       "frontend",
@@ -102,8 +102,8 @@
       "ui"
     ],
     "created_at": "2013-05-24T16:15:54Z",
-    "updated_at": "2026-12-07T21:01:58Z",
-    "pushed_at": "2026-12-07T17:37:13Z",
+    "updated_at": "2026-12-15T03:48:44Z",
+    "pushed_at": "2026-12-14T23:47:59Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -111,7 +111,7 @@
     "matched_topics": [
       "React"
     ],
-    "quality_score": 85.65
+    "quality_score": 85.64
   },
   {
     "id": 28457823,
@@ -121,9 +121,9 @@
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
     "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "language": "TypeScript",
-    "stars": 460034,
-    "forks": 47390,
-    "open_issues": 147,
+    "stars": 460281,
+    "forks": 47294,
+    "open_issues": 139,
     "topics": [
       "careers",
       "certification",
@@ -142,8 +142,8 @@
       "teachers"
     ],
     "created_at": "2014-12-24T17:49:19Z",
-    "updated_at": "2026-12-07T20:34:59Z",
-    "pushed_at": "2026-12-07T20:31:07Z",
+    "updated_at": "2026-12-15T03:32:56Z",
+    "pushed_at": "2026-12-14T21:28:28Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -151,7 +151,7 @@
     "matched_topics": [
       "React"
     ],
-    "quality_score": 85.53
+    "quality_score": 85.52
   },
   {
     "id": 614765452,
@@ -161,9 +161,9 @@
     "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
     "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
     "language": "Python",
-    "stars": 188338,
-    "forks": 45818,
-    "open_issues": 850,
+    "stars": 188519,
+    "forks": 45789,
+    "open_issues": 820,
     "topics": [
       "agentic-ai",
       "agentic-workflow",
@@ -187,8 +187,8 @@
       "workflow-automation"
     ],
     "created_at": "2023-03-16T09:21:07Z",
-    "updated_at": "2026-12-07T20:44:11Z",
-    "pushed_at": "2026-12-07T21:04:10Z",
+    "updated_at": "2026-12-15T03:52:10Z",
+    "pushed_at": "2026-12-15T04:01:17Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -207,9 +207,9 @@
     "description": "The React Framework",
     "html_url": "https://github.com/vercel/next.js",
     "language": "JavaScript",
-    "stars": 144027,
-    "forks": 32689,
-    "open_issues": 4201,
+    "stars": 144024,
+    "forks": 32553,
+    "open_issues": 4226,
     "topics": [
       "blog",
       "browser",
@@ -227,8 +227,8 @@
       "vercel"
     ],
     "created_at": "2016-10-05T23:32:51Z",
-    "updated_at": "2026-12-07T20:29:55Z",
-    "pushed_at": "2026-12-07T20:59:23Z",
+    "updated_at": "2026-12-15T03:06:52Z",
+    "pushed_at": "2026-12-15T02:53:04Z",
     "default_branch": "canary",
     "archived": false,
     "fork": false,
@@ -246,9 +246,9 @@
     "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
     "html_url": "https://github.com/home-assistant/core",
     "language": "Python",
-    "stars": 92779,
-    "forks": 39500,
-    "open_issues": 4015,
+    "stars": 92876,
+    "forks": 39543,
+    "open_issues": 4045,
     "topics": [
       "asyncio",
       "hacktoberfest",
@@ -260,8 +260,8 @@
       "raspberry-pi"
     ],
     "created_at": "2013-09-17T07:29:48Z",
-    "updated_at": "2026-12-07T20:53:39Z",
-    "pushed_at": "2026-12-07T20:34:05Z",
+    "updated_at": "2026-12-15T03:36:56Z",
+    "pushed_at": "2026-12-15T02:17:59Z",
     "default_branch": "dev",
     "archived": false,
     "fork": false,
@@ -279,9 +279,9 @@
     "description": "An agentic skills framework & software development methodology that works.",
     "html_url": "https://github.com/obra/superpowers",
     "language": "Shell",
-    "stars": 334400,
-    "forks": 29939,
-    "open_issues": 390,
+    "stars": 337944,
+    "forks": 30187,
+    "open_issues": 237,
     "topics": [
       "ai",
       "brainstorming",
@@ -293,8 +293,8 @@
       "superpowers"
     ],
     "created_at": "2025-10-09T19:45:18Z",
-    "updated_at": "2026-12-07T21:02:23Z",
-    "pushed_at": "2026-11-28T05:13:56Z",
+    "updated_at": "2026-12-15T04:08:38Z",
+    "pushed_at": "2026-12-12T00:33:23Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -302,7 +302,7 @@
     "matched_topics": [
       "AI agents"
     ],
-    "quality_score": 84.86
+    "quality_score": 84.92
   },
   {
     "id": 1075372545,
@@ -312,12 +312,12 @@
     "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
     "html_url": "https://github.com/msitarzewski/agency-agents",
     "language": "Shell",
-    "stars": 173518,
-    "forks": 28396,
-    "open_issues": 299,
+    "stars": 175560,
+    "forks": 28706,
+    "open_issues": 295,
     "topics": [],
     "created_at": "2025-10-13T12:12:29Z",
-    "updated_at": "2026-12-07T20:54:47Z",
+    "updated_at": "2026-12-15T04:06:56Z",
     "pushed_at": "2026-12-03T17:06:38Z",
     "default_branch": "main",
     "archived": false,
@@ -326,7 +326,7 @@
     "matched_topics": [
       "AI agents"
     ],
-    "quality_score": 84.83
+    "quality_score": 84.8
   },
   {
     "id": 291137,
@@ -336,9 +336,9 @@
     "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
     "html_url": "https://github.com/ohmyzsh/ohmyzsh",
     "language": "Shell",
-    "stars": 191208,
-    "forks": 27042,
-    "open_issues": 92,
+    "stars": 191214,
+    "forks": 26866,
+    "open_issues": 87,
     "topics": [
       "cli",
       "cli-app",
@@ -357,8 +357,8 @@
       "zsh-configuration"
     ],
     "created_at": "2009-08-28T18:15:37Z",
-    "updated_at": "2026-12-07T20:43:01Z",
-    "pushed_at": "2026-12-06T12:52:03Z",
+    "updated_at": "2026-12-15T03:59:57Z",
+    "pushed_at": "2026-12-14T18:48:29Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -366,7 +366,7 @@
     "matched_topics": [
       "Docker"
     ],
-    "quality_score": 84.79
+    "quality_score": 84.78
   },
   {
     "id": 4164482,
@@ -376,9 +376,9 @@
     "description": "The Web framework for perfectionists with deadlines.",
     "html_url": "https://github.com/django/django",
     "language": "Python",
-    "stars": 91338,
-    "forks": 35032,
-    "open_issues": 539,
+    "stars": 91327,
+    "forks": 34899,
+    "open_issues": 548,
     "topics": [
       "apps",
       "django",
@@ -391,8 +391,8 @@
       "web"
     ],
     "created_at": "2012-04-28T02:47:18Z",
-    "updated_at": "2026-12-07T20:50:55Z",
-    "pushed_at": "2026-12-07T19:17:48Z",
+    "updated_at": "2026-12-15T02:05:05Z",
+    "pushed_at": "2026-12-14T22:11:15Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -400,7 +400,7 @@
     "matched_topics": [
       "Django"
     ],
-    "quality_score": 84.78
+    "quality_score": 84.77
   },
   {
     "id": 626805178,
@@ -410,9 +410,9 @@
     "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
     "html_url": "https://github.com/langgenius/dify",
     "language": "Python",
-    "stars": 162595,
-    "forks": 25705,
-    "open_issues": 1407,
+    "stars": 163083,
+    "forks": 25822,
+    "open_issues": 1530,
     "topics": [
       "agent",
       "agentic-ai",
@@ -435,8 +435,8 @@
       "workflow"
     ],
     "created_at": "2023-04-12T07:40:24Z",
-    "updated_at": "2026-12-07T20:39:11Z",
-    "pushed_at": "2026-12-07T20:29:24Z",
+    "updated_at": "2026-12-15T04:06:05Z",
+    "pushed_at": "2026-12-15T03:53:34Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -445,7 +445,7 @@
       "AI agents",
       "Python automation"
     ],
-    "quality_score": 84.73
+    "quality_score": 84.74
   },
   {
     "id": 29028775,
@@ -455,9 +455,9 @@
     "description": "A framework for building native applications using React",
     "html_url": "https://github.com/react/react-native",
     "language": "C++",
-    "stars": 127072,
-    "forks": 25469,
-    "open_issues": 1577,
+    "stars": 127126,
+    "forks": 25499,
+    "open_issues": 1650,
     "topics": [
       "android",
       "app-framework",
@@ -469,8 +469,8 @@
       "react-native"
     ],
     "created_at": "2015-01-09T18:10:16Z",
-    "updated_at": "2026-12-07T20:28:36Z",
-    "pushed_at": "2026-12-07T19:44:20Z",
+    "updated_at": "2026-12-15T03:40:51Z",
+    "pushed_at": "2026-12-14T23:27:17Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -488,9 +488,9 @@
     "description": "The agent engineering platform.",
     "html_url": "https://github.com/langchain-ai/langchain",
     "language": "Python",
-    "stars": 150485,
-    "forks": 25246,
-    "open_issues": 814,
+    "stars": 150812,
+    "forks": 25299,
+    "open_issues": 845,
     "topics": [
       "agents",
       "ai",
@@ -514,8 +514,8 @@
       "typescript"
     ],
     "created_at": "2022-10-17T02:58:36Z",
-    "updated_at": "2026-12-07T20:39:58Z",
-    "pushed_at": "2026-12-07T21:00:32Z",
+    "updated_at": "2026-12-15T03:36:57Z",
+    "pushed_at": "2026-12-15T00:01:25Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -533,9 +533,9 @@
     "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
     "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
     "language": "Python",
-    "stars": 147154,
-    "forks": 21737,
-    "open_issues": 66,
+    "stars": 148113,
+    "forks": 21875,
+    "open_issues": 44,
     "topics": [
       "agents",
       "llms",
@@ -543,8 +543,8 @@
       "rag"
     ],
     "created_at": "2024-04-29T05:30:25Z",
-    "updated_at": "2026-12-07T20:50:12Z",
-    "pushed_at": "2026-12-05T06:13:02Z",
+    "updated_at": "2026-12-15T04:02:45Z",
+    "pushed_at": "2026-12-11T20:29:35Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -552,7 +552,7 @@
     "matched_topics": [
       "AI agents"
     ],
-    "quality_score": 84.49
+    "quality_score": 84.5
   },
   {
     "id": 1106996539,
@@ -562,9 +562,9 @@
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "language": "Python",
-    "stars": 160467,
-    "forks": 16876,
-    "open_issues": 90,
+    "stars": 163823,
+    "forks": 17203,
+    "open_issues": 89,
     "topics": [
       "ai-skills",
       "antigravity",
@@ -587,8 +587,8 @@
       "windsurf-ai"
     ],
     "created_at": "2025-11-30T11:36:31Z",
-    "updated_at": "2026-12-07T21:01:03Z",
-    "pushed_at": "2026-12-07T13:04:45Z",
+    "updated_at": "2026-12-15T04:08:22Z",
+    "pushed_at": "2026-12-14T19:05:51Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -596,7 +596,7 @@
     "matched_topics": [
       "React"
     ],
-    "quality_score": 84.18
+    "quality_score": 84.2
   },
   {
     "id": 214587193,
@@ -606,9 +606,9 @@
     "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
     "html_url": "https://github.com/supabase/supabase",
     "language": "TypeScript",
-    "stars": 115968,
-    "forks": 15149,
-    "open_issues": 1446,
+    "stars": 115986,
+    "forks": 15093,
+    "open_issues": 1473,
     "topics": [
       "ai",
       "alternative",
@@ -631,8 +631,8 @@
       "websockets"
     ],
     "created_at": "2019-10-12T05:56:49Z",
-    "updated_at": "2026-12-07T20:57:25Z",
-    "pushed_at": "2026-12-07T21:02:34Z",
+    "updated_at": "2026-12-15T04:02:47Z",
+    "pushed_at": "2026-12-15T03:43:55Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -643,45 +643,6 @@
     "quality_score": 84.04
   },
   {
-    "id": 14098069,
-    "full_name": "justjavac/free-programming-books-zh_CN",
-    "name": "free-programming-books-zh_CN",
-    "owner": "justjavac",
-    "description": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
-    "html_url": "https://github.com/justjavac/free-programming-books-zh_CN",
-    "language": null,
-    "stars": 119778,
-    "forks": 28226,
-    "open_issues": 9,
-    "topics": [
-      "android",
-      "angular",
-      "books",
-      "free",
-      "ios",
-      "javascript",
-      "kotlin",
-      "pdf",
-      "programming",
-      "python",
-      "react",
-      "react-native",
-      "swift",
-      "vue"
-    ],
-    "created_at": "2013-11-04T01:59:19Z",
-    "updated_at": "2026-12-07T19:12:19Z",
-    "pushed_at": "2026-07-29T00:39:06Z",
-    "default_branch": "main",
-    "archived": false,
-    "fork": false,
-    "search_score": 1.0,
-    "matched_topics": [
-      "React"
-    ],
-    "quality_score": 83.95
-  },
-  {
     "id": 997737944,
     "full_name": "ruvnet/RuView",
     "name": "RuView",
@@ -689,9 +650,9 @@
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
     "html_url": "https://github.com/ruvnet/RuView",
     "language": "Rust",
-    "stars": 106418,
-    "forks": 13874,
-    "open_issues": 667,
+    "stars": 107413,
+    "forks": 13989,
+    "open_issues": 702,
     "topics": [
       "claude",
       "claude-code",
@@ -714,8 +675,8 @@
       "wifi-security"
     ],
     "created_at": "2025-06-07T04:32:30Z",
-    "updated_at": "2026-12-07T20:59:16Z",
-    "pushed_at": "2026-12-07T18:12:06Z",
+    "updated_at": "2026-12-15T03:55:34Z",
+    "pushed_at": "2026-12-15T00:28:32Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -723,48 +684,81 @@
     "matched_topics": [
       "React"
     ],
-    "quality_score": 83.93
+    "quality_score": 83.94
   },
   {
-    "id": 127988011,
-    "full_name": "macrozheng/mall",
-    "name": "mall",
-    "owner": "macrozheng",
-    "description": "mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。",
-    "html_url": "https://github.com/macrozheng/mall",
-    "language": "Java",
-    "stars": 85103,
-    "forks": 29797,
-    "open_issues": 17,
+    "id": 14098069,
+    "full_name": "justjavac/free-programming-books-zh_CN",
+    "name": "free-programming-books-zh_CN",
+    "owner": "justjavac",
+    "description": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
+    "html_url": "https://github.com/justjavac/free-programming-books-zh_CN",
+    "language": null,
+    "stars": 119828,
+    "forks": 28208,
+    "open_issues": 9,
     "topics": [
-      "docker",
-      "elasticsearch",
-      "elk",
-      "java",
-      "mongodb",
-      "mybatis",
-      "mysql",
-      "rabbitmq",
-      "redis",
-      "spring",
-      "spring-boot",
-      "spring-cloud",
-      "spring-security",
-      "springboot",
-      "springcloud",
-      "swagger-ui"
+      "android",
+      "angular",
+      "books",
+      "free",
+      "ios",
+      "javascript",
+      "kotlin",
+      "pdf",
+      "programming",
+      "python",
+      "react",
+      "react-native",
+      "swift",
+      "vue"
     ],
-    "created_at": "2018-04-04T01:11:44Z",
-    "updated_at": "2026-12-07T16:46:15Z",
-    "pushed_at": "2026-09-15T02:34:44Z",
-    "default_branch": "master",
+    "created_at": "2013-11-04T01:59:19Z",
+    "updated_at": "2026-12-15T04:03:05Z",
+    "pushed_at": "2026-07-29T00:39:06Z",
+    "default_branch": "main",
     "archived": false,
     "fork": false,
     "search_score": 1.0,
     "matched_topics": [
-      "Docker"
+      "React"
     ],
-    "quality_score": 83.72
+    "quality_score": 83.9
+  },
+  {
+    "id": 1266797999,
+    "full_name": "DietrichGebert/ponytail",
+    "name": "ponytail",
+    "owner": "DietrichGebert",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "html_url": "https://github.com/DietrichGebert/ponytail",
+    "language": "JavaScript",
+    "stars": 213289,
+    "forks": 12648,
+    "open_issues": 372,
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "cursor-rules",
+      "developer-tools",
+      "llm",
+      "prompt-engineering",
+      "yagni"
+    ],
+    "created_at": "2026-06-12T00:52:37Z",
+    "updated_at": "2026-12-15T04:07:55Z",
+    "pushed_at": "2026-12-14T17:44:57Z",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false,
+    "search_score": 1.0,
+    "matched_topics": [
+      "AI agents"
+    ],
+    "quality_score": 83.8
   },
   {
     "id": 787076358,
@@ -774,9 +768,9 @@
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
     "html_url": "https://github.com/firecrawl/firecrawl",
     "language": "TypeScript",
-    "stars": 217958,
-    "forks": 11590,
-    "open_issues": 912,
+    "stars": 220455,
+    "forks": 11622,
+    "open_issues": 919,
     "topics": [
       "ai",
       "ai-agents",
@@ -799,8 +793,8 @@
       "webscraping"
     ],
     "created_at": "2024-04-15T21:02:29Z",
-    "updated_at": "2026-12-07T21:02:40Z",
-    "pushed_at": "2026-12-07T21:03:13Z",
+    "updated_at": "2026-12-15T04:07:16Z",
+    "pushed_at": "2026-12-14T21:49:46Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -811,49 +805,6 @@
     "quality_score": 83.69
   },
   {
-    "id": 585146387,
-    "full_name": "shadcn-ui/ui",
-    "name": "ui",
-    "owner": "shadcn-ui",
-    "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-    "html_url": "https://github.com/shadcn-ui/ui",
-    "language": "TypeScript",
-    "stars": 130174,
-    "forks": 11523,
-    "open_issues": 1744,
-    "topics": [
-      "ai",
-      "base-ui",
-      "components",
-      "gen-ui",
-      "generative-ai",
-      "generative-ui",
-      "laravel",
-      "nextjs",
-      "radix-ui",
-      "react",
-      "react-aria",
-      "react-aria-components",
-      "shadcn",
-      "tailwindcss",
-      "tanstack",
-      "ui",
-      "vite"
-    ],
-    "created_at": "2023-01-04T12:43:27Z",
-    "updated_at": "2026-12-07T21:00:11Z",
-    "pushed_at": "2026-12-07T21:02:55Z",
-    "default_branch": "main",
-    "archived": false,
-    "fork": false,
-    "search_score": 1.0,
-    "matched_topics": [
-      "React accessibility",
-      "React"
-    ],
-    "quality_score": 83.68
-  },
-  {
     "id": 872119017,
     "full_name": "D4Vinci/Scrapling",
     "name": "Scrapling",
@@ -861,9 +812,9 @@
     "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
     "html_url": "https://github.com/D4Vinci/Scrapling",
     "language": "Python",
-    "stars": 108429,
-    "forks": 11420,
-    "open_issues": 19,
+    "stars": 109451,
+    "forks": 11541,
+    "open_issues": 5,
     "topics": [
       "ai",
       "ai-scraping",
@@ -887,8 +838,8 @@
       "xpath"
     ],
     "created_at": "2024-10-13T20:29:53Z",
-    "updated_at": "2026-12-07T20:51:56Z",
-    "pushed_at": "2026-12-07T10:06:06Z",
+    "updated_at": "2026-12-15T03:53:19Z",
+    "pushed_at": "2026-12-13T18:50:10Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -896,73 +847,91 @@
     "matched_topics": [
       "Python automation"
     ],
+    "quality_score": 83.68
+  },
+  {
+    "id": 127988011,
+    "full_name": "macrozheng/mall",
+    "name": "mall",
+    "owner": "macrozheng",
+    "description": "mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。",
+    "html_url": "https://github.com/macrozheng/mall",
+    "language": "Java",
+    "stars": 85112,
+    "forks": 29792,
+    "open_issues": 24,
+    "topics": [
+      "docker",
+      "elasticsearch",
+      "elk",
+      "java",
+      "mongodb",
+      "mybatis",
+      "mysql",
+      "rabbitmq",
+      "redis",
+      "spring",
+      "spring-boot",
+      "spring-cloud",
+      "spring-security",
+      "springboot",
+      "springcloud",
+      "swagger-ui"
+    ],
+    "created_at": "2018-04-04T01:11:44Z",
+    "updated_at": "2026-12-15T03:19:19Z",
+    "pushed_at": "2026-09-15T02:34:44Z",
+    "default_branch": "master",
+    "archived": false,
+    "fork": false,
+    "search_score": 1.0,
+    "matched_topics": [
+      "Docker"
+    ],
     "quality_score": 83.67
   },
   {
-    "id": 1266797999,
-    "full_name": "DietrichGebert/ponytail",
-    "name": "ponytail",
-    "owner": "DietrichGebert",
-    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "html_url": "https://github.com/DietrichGebert/ponytail",
-    "language": "JavaScript",
-    "stars": 206563,
-    "forks": 11931,
-    "open_issues": 383,
+    "id": 585146387,
+    "full_name": "shadcn-ui/ui",
+    "name": "ui",
+    "owner": "shadcn-ui",
+    "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+    "html_url": "https://github.com/shadcn-ui/ui",
+    "language": "TypeScript",
+    "stars": 130612,
+    "forks": 11438,
+    "open_issues": 1814,
     "topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude",
-      "claude-code",
-      "claude-code-plugin",
-      "cursor-rules",
-      "developer-tools",
-      "llm",
-      "prompt-engineering",
-      "yagni"
-    ],
-    "created_at": "2026-06-12T00:52:37Z",
-    "updated_at": "2026-12-07T21:03:27Z",
-    "pushed_at": "2026-11-22T02:31:58Z",
-    "default_branch": "main",
-    "archived": false,
-    "fork": false,
-    "search_score": 1.0,
-    "matched_topics": [
-      "AI agents"
-    ],
-    "quality_score": 83.62
-  },
-  {
-    "id": 599320067,
-    "full_name": "langflow-ai/langflow",
-    "name": "langflow",
-    "owner": "langflow-ai",
-    "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-    "html_url": "https://github.com/langflow-ai/langflow",
-    "language": "Python",
-    "stars": 157144,
-    "forks": 10506,
-    "open_issues": 1454,
-    "topics": [
-      "agents",
-      "chatgpt",
+      "ai",
+      "base-ui",
+      "components",
+      "gen-ui",
       "generative-ai",
-      "large-language-models",
-      "multiagent",
-      "react-flow"
+      "generative-ui",
+      "laravel",
+      "nextjs",
+      "radix-ui",
+      "react",
+      "react-aria",
+      "react-aria-components",
+      "shadcn",
+      "tailwindcss",
+      "tanstack",
+      "ui",
+      "vite"
     ],
-    "created_at": "2023-02-08T22:28:03Z",
-    "updated_at": "2026-12-07T19:56:27Z",
-    "pushed_at": "2026-12-07T21:02:24Z",
+    "created_at": "2023-01-04T12:43:27Z",
+    "updated_at": "2026-12-15T04:05:06Z",
+    "pushed_at": "2026-12-10T16:15:37Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
     "search_score": 1.0,
     "matched_topics": [
-      "AI agents"
+      "React accessibility",
+      "React"
     ],
-    "quality_score": 83.56
+    "quality_score": 83.64
   },
   {
     "id": 1165277268,
@@ -972,9 +941,9 @@
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "html_url": "https://github.com/Panniantong/Agent-Reach",
     "language": "Python",
-    "stars": 118190,
-    "forks": 10688,
-    "open_issues": 195,
+    "stars": 120392,
+    "forks": 10936,
+    "open_issues": 230,
     "topics": [
       "agent-infrastructure",
       "ai-agent",
@@ -995,8 +964,8 @@
       "youtube-transcript"
     ],
     "created_at": "2026-02-24T02:10:24Z",
-    "updated_at": "2026-12-07T21:00:10Z",
-    "pushed_at": "2026-12-04T13:06:06Z",
+    "updated_at": "2026-12-15T04:00:56Z",
+    "pushed_at": "2026-12-12T07:17:28Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -1004,7 +973,38 @@
     "matched_topics": [
       "Python automation"
     ],
-    "quality_score": 83.56
+    "quality_score": 83.6
+  },
+  {
+    "id": 599320067,
+    "full_name": "langflow-ai/langflow",
+    "name": "langflow",
+    "owner": "langflow-ai",
+    "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+    "html_url": "https://github.com/langflow-ai/langflow",
+    "language": "Python",
+    "stars": 157283,
+    "forks": 10521,
+    "open_issues": 1494,
+    "topics": [
+      "agents",
+      "chatgpt",
+      "generative-ai",
+      "large-language-models",
+      "multiagent",
+      "react-flow"
+    ],
+    "created_at": "2023-02-08T22:28:03Z",
+    "updated_at": "2026-12-15T01:37:18Z",
+    "pushed_at": "2026-12-15T03:27:59Z",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false,
+    "search_score": 1.0,
+    "matched_topics": [
+      "AI agents"
+    ],
+    "quality_score": 83.57
   },
   {
     "id": 160919119,
@@ -1014,9 +1014,9 @@
     "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
     "html_url": "https://github.com/fastapi/fastapi",
     "language": "Python",
-    "stars": 105332,
-    "forks": 10402,
-    "open_issues": 44,
+    "stars": 105398,
+    "forks": 10391,
+    "open_issues": 45,
     "topics": [
       "api",
       "async",
@@ -1034,8 +1034,8 @@
       "websockets"
     ],
     "created_at": "2018-12-08T08:21:47Z",
-    "updated_at": "2026-12-07T20:33:39Z",
-    "pushed_at": "2026-12-05T12:53:01Z",
+    "updated_at": "2026-12-15T03:37:00Z",
+    "pushed_at": "2026-12-14T18:08:29Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -1043,7 +1043,7 @@
     "matched_topics": [
       "FastAPI"
     ],
-    "quality_score": 83.54
+    "quality_score": 83.55
   },
   {
     "id": 594155488,
@@ -1053,9 +1053,9 @@
     "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
     "html_url": "https://github.com/Stirling-Tools/Stirling-PDF",
     "language": "TypeScript",
-    "stars": 98336,
-    "forks": 9361,
-    "open_issues": 500,
+    "stars": 98882,
+    "forks": 9269,
+    "open_issues": 489,
     "topics": [
       "docker",
       "hacktoberfest",
@@ -1072,8 +1072,8 @@
       "self-hosted"
     ],
     "created_at": "2023-01-27T18:22:42Z",
-    "updated_at": "2026-12-07T20:30:27Z",
-    "pushed_at": "2026-12-07T20:37:58Z",
+    "updated_at": "2026-12-15T04:02:31Z",
+    "pushed_at": "2026-12-15T03:57:26Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -1081,7 +1081,7 @@
     "matched_topics": [
       "Docker"
     ],
-    "quality_score": 83.35
+    "quality_score": 83.36
   },
   {
     "id": 3638964,
@@ -1091,16 +1091,16 @@
     "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com.",
     "html_url": "https://github.com/ansible/ansible",
     "language": "Python",
-    "stars": 71804,
-    "forks": 24376,
-    "open_issues": 907,
+    "stars": 71733,
+    "forks": 24360,
+    "open_issues": 927,
     "topics": [
       "ansible",
       "python"
     ],
     "created_at": "2012-03-06T14:58:02Z",
-    "updated_at": "2026-12-07T20:38:03Z",
-    "pushed_at": "2026-12-04T16:34:38Z",
+    "updated_at": "2026-12-15T02:34:42Z",
+    "pushed_at": "2026-12-11T15:07:19Z",
     "default_branch": "devel",
     "archived": false,
     "fork": false,
@@ -1118,9 +1118,9 @@
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "html_url": "https://github.com/apache/superset",
     "language": "Python",
-    "stars": 75832,
-    "forks": 18694,
-    "open_issues": 516,
+    "stars": 75922,
+    "forks": 18690,
+    "open_issues": 574,
     "topics": [
       "analytics",
       "apache",
@@ -1142,8 +1142,8 @@
       "superset"
     ],
     "created_at": "2015-07-21T18:55:34Z",
-    "updated_at": "2026-12-07T20:40:27Z",
-    "pushed_at": "2026-12-07T20:41:40Z",
+    "updated_at": "2026-12-15T03:22:04Z",
+    "pushed_at": "2026-12-15T04:06:38Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -1151,7 +1151,7 @@
     "matched_topics": [
       "Flask"
     ],
-    "quality_score": 83.23
+    "quality_score": 83.24
   },
   {
     "id": 382496361,
@@ -1161,9 +1161,9 @@
     "description": "A fancy self-hosted monitoring tool",
     "html_url": "https://github.com/louislam/uptime-kuma",
     "language": "JavaScript",
-    "stars": 95311,
-    "forks": 8929,
-    "open_issues": 882,
+    "stars": 95564,
+    "forks": 8954,
+    "open_issues": 886,
     "topics": [
       "docker",
       "monitor",
@@ -1179,8 +1179,8 @@
       "websocket"
     ],
     "created_at": "2021-07-03T01:02:42Z",
-    "updated_at": "2026-12-07T20:56:30Z",
-    "pushed_at": "2026-12-07T00:04:44Z",
+    "updated_at": "2026-12-15T04:02:42Z",
+    "pushed_at": "2026-12-15T00:05:29Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -1188,7 +1188,7 @@
     "matched_topics": [
       "Docker"
     ],
-    "quality_score": 83.16
+    "quality_score": 83.18
   },
   {
     "id": 7691631,
@@ -1198,9 +1198,9 @@
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
     "html_url": "https://github.com/moby/moby",
     "language": "Go",
-    "stars": 72374,
-    "forks": 19352,
-    "open_issues": 3999,
+    "stars": 72384,
+    "forks": 19307,
+    "open_issues": 4016,
     "topics": [
       "containers",
       "docker",
@@ -1208,8 +1208,8 @@
       "golang"
     ],
     "created_at": "2013-01-18T18:10:57Z",
-    "updated_at": "2026-12-07T20:49:53Z",
-    "pushed_at": "2026-12-07T19:39:00Z",
+    "updated_at": "2026-12-15T03:42:14Z",
+    "pushed_at": "2026-12-14T17:49:37Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -1217,7 +1217,7 @@
     "matched_topics": [
       "Docker"
     ],
-    "quality_score": 83.1
+    "quality_score": 83.09
   },
   {
     "id": 596892,
@@ -1227,8 +1227,8 @@
     "description": "The Python micro framework for building web applications.",
     "html_url": "https://github.com/pallets/flask",
     "language": "Python",
-    "stars": 74776,
-    "forks": 17341,
+    "stars": 74633,
+    "forks": 17353,
     "open_issues": 4,
     "topics": [
       "flask",
@@ -1240,7 +1240,7 @@
       "wsgi"
     ],
     "created_at": "2010-04-06T11:11:59Z",
-    "updated_at": "2026-12-07T21:01:03Z",
+    "updated_at": "2026-12-15T03:00:23Z",
     "pushed_at": "2026-10-30T15:05:22Z",
     "default_branch": "main",
     "archived": false,
@@ -1249,7 +1249,7 @@
     "matched_topics": [
       "Flask"
     ],
-    "quality_score": 82.82
+    "quality_score": 82.76
   },
   {
     "id": 222751131,
@@ -1259,9 +1259,9 @@
     "description": "The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100 days. Follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw",
     "html_url": "https://github.com/Asabeneh/30-Days-Of-Python",
     "language": "Python",
-    "stars": 80314,
-    "forks": 14338,
-    "open_issues": 253,
+    "stars": 80694,
+    "forks": 14407,
+    "open_issues": 262,
     "topics": [
       "30-days-of-python",
       "data",
@@ -1280,7 +1280,7 @@
       "python3"
     ],
     "created_at": "2019-11-19T17:24:16Z",
-    "updated_at": "2026-12-07T20:54:06Z",
+    "updated_at": "2026-12-15T04:02:32Z",
     "pushed_at": "2026-09-30T08:10:34Z",
     "default_branch": "master",
     "archived": false,
@@ -1289,7 +1289,7 @@
     "matched_topics": [
       "Flask"
     ],
-    "quality_score": 82.64
+    "quality_score": 82.62
   },
   {
     "id": 52631841,
@@ -1299,12 +1299,12 @@
     "description": "\"The mother of all demo apps\" — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more",
     "html_url": "https://github.com/realworld-apps/realworld",
     "language": "TypeScript",
-    "stars": 84433,
-    "forks": 7682,
-    "open_issues": 29,
+    "stars": 84449,
+    "forks": 7677,
+    "open_issues": 33,
     "topics": [],
     "created_at": "2016-02-26T20:49:53Z",
-    "updated_at": "2026-12-07T20:44:28Z",
+    "updated_at": "2026-12-14T23:54:15Z",
     "pushed_at": "2026-11-20T12:36:08Z",
     "default_branch": "main",
     "archived": false,
@@ -1313,7 +1313,7 @@
     "matched_topics": [
       "Django"
     ],
-    "quality_score": 82.38
+    "quality_score": 82.33
   },
   {
     "id": 10744183,
@@ -1323,9 +1323,9 @@
     "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
     "html_url": "https://github.com/netdata/netdata",
     "language": "Go",
-    "stars": 81814,
-    "forks": 6760,
-    "open_issues": 487,
+    "stars": 81914,
+    "forks": 6771,
+    "open_issues": 478,
     "topics": [
       "ai",
       "anomaly-detection",
@@ -1349,8 +1349,8 @@
       "sysadmin"
     ],
     "created_at": "2013-06-17T18:39:10Z",
-    "updated_at": "2026-12-07T20:33:34Z",
-    "pushed_at": "2026-12-07T21:00:22Z",
+    "updated_at": "2026-12-15T03:48:17Z",
+    "pushed_at": "2026-12-15T00:16:04Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -1369,9 +1369,9 @@
     "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
     "html_url": "https://github.com/headroomlabs-ai/headroom",
     "language": "Python",
-    "stars": 81678,
-    "forks": 6448,
-    "open_issues": 401,
+    "stars": 82093,
+    "forks": 6502,
+    "open_issues": 350,
     "topics": [
       "agent",
       "ai",
@@ -1395,8 +1395,8 @@
       "typescript"
     ],
     "created_at": "2026-01-07T19:58:51Z",
-    "updated_at": "2026-12-07T20:59:11Z",
-    "pushed_at": "2026-12-07T20:40:22Z",
+    "updated_at": "2026-12-15T04:08:33Z",
+    "pushed_at": "2026-12-15T03:46:00Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -1404,7 +1404,7 @@
     "matched_topics": [
       "FastAPI"
     ],
-    "quality_score": 82.14
+    "quality_score": 82.17
   },
   {
     "id": 572984571,
@@ -1414,8 +1414,8 @@
     "description": "The open alternative to Salesforce, designed for AI.",
     "html_url": "https://github.com/twentyhq/twenty",
     "language": "TypeScript",
-    "stars": 61989,
-    "forks": 10339,
+    "stars": 62258,
+    "forks": 10429,
     "open_issues": 168,
     "topics": [
       "crm",
@@ -1437,8 +1437,8 @@
       "web"
     ],
     "created_at": "2022-12-01T13:04:40Z",
-    "updated_at": "2026-12-07T20:59:01Z",
-    "pushed_at": "2026-12-07T20:42:31Z",
+    "updated_at": "2026-12-15T03:47:02Z",
+    "pushed_at": "2026-12-15T03:47:12Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -1446,7 +1446,7 @@
     "matched_topics": [
       "PostgreSQL"
     ],
-    "quality_score": 81.67
+    "quality_score": 81.7
   },
   {
     "id": 212639071,
@@ -1456,8 +1456,8 @@
     "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
     "html_url": "https://github.com/bregman-arie/devops-exercises",
     "language": "Python",
-    "stars": 87092,
-    "forks": 20718,
+    "stars": 87168,
+    "forks": 20733,
     "open_issues": 59,
     "topics": [
       "ansible",
@@ -1481,7 +1481,7 @@
       "terraform"
     ],
     "created_at": "2019-10-03T17:31:21Z",
-    "updated_at": "2026-12-07T19:11:54Z",
+    "updated_at": "2026-12-14T20:03:14Z",
     "pushed_at": "2025-12-27T14:22:30Z",
     "default_branch": "master",
     "archived": false,
@@ -1490,7 +1490,7 @@
     "matched_topics": [
       "Docker"
     ],
-    "quality_score": 81.54
+    "quality_score": 81.5
   },
   {
     "id": 33884891,
@@ -1500,9 +1500,9 @@
     "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
     "html_url": "https://github.com/apache/airflow",
     "language": "Python",
-    "stars": 47866,
-    "forks": 18520,
-    "open_issues": 2091,
+    "stars": 47933,
+    "forks": 18595,
+    "open_issues": 2223,
     "topics": [
       "airflow",
       "apache",
@@ -1526,8 +1526,8 @@
       "workflow-orchestration"
     ],
     "created_at": "2015-04-13T18:04:58Z",
-    "updated_at": "2026-12-07T20:36:27Z",
-    "pushed_at": "2026-12-07T20:47:40Z",
+    "updated_at": "2026-12-15T03:43:59Z",
+    "pushed_at": "2026-12-15T03:12:14Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -1535,7 +1535,7 @@
     "matched_topics": [
       "Python automation"
     ],
-    "quality_score": 81.42
+    "quality_score": 81.43
   },
   {
     "id": 332880689,
@@ -1545,9 +1545,9 @@
     "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
     "html_url": "https://github.com/coollabsio/coolify",
     "language": "PHP",
-    "stars": 68012,
-    "forks": 6254,
-    "open_issues": 53,
+    "stars": 68315,
+    "forks": 6292,
+    "open_issues": 39,
     "topics": [
       "coolify",
       "databases",
@@ -1571,8 +1571,8 @@
       "svelte5"
     ],
     "created_at": "2021-01-25T20:54:01Z",
-    "updated_at": "2026-12-07T20:48:54Z",
-    "pushed_at": "2026-12-07T21:00:15Z",
+    "updated_at": "2026-12-15T03:38:24Z",
+    "pushed_at": "2026-12-14T22:43:28Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -1580,7 +1580,7 @@
     "matched_topics": [
       "Docker"
     ],
-    "quality_score": 81.38
+    "quality_score": 81.41
   },
   {
     "id": 42408804,
@@ -1590,9 +1590,9 @@
     "description": "The Cloud Native Application Proxy",
     "html_url": "https://github.com/traefik/traefik",
     "language": "Go",
-    "stars": 66040,
-    "forks": 6348,
-    "open_issues": 1053,
+    "stars": 65967,
+    "forks": 6360,
+    "open_issues": 1078,
     "topics": [
       "consul",
       "docker",
@@ -1610,50 +1610,14 @@
       "traefik"
     ],
     "created_at": "2015-09-13T19:04:02Z",
-    "updated_at": "2026-12-07T20:39:00Z",
-    "pushed_at": "2026-12-07T10:10:08Z",
+    "updated_at": "2026-12-15T03:28:49Z",
+    "pushed_at": "2026-12-14T16:30:09Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
     "search_score": 1.0,
     "matched_topics": [
       "Docker"
-    ],
-    "quality_score": 81.28
-  },
-  {
-    "id": 350360184,
-    "full_name": "calcom/cal.diy",
-    "name": "cal.diy",
-    "owner": "calcom",
-    "description": "Scheduling infrastructure for absolutely everyone.",
-    "html_url": "https://github.com/calcom/cal.diy",
-    "language": "TypeScript",
-    "stars": 50650,
-    "forks": 15849,
-    "open_issues": 1707,
-    "topics": [
-      "next-auth",
-      "nextjs",
-      "open-source",
-      "postgresql",
-      "prisma",
-      "t3-stack",
-      "tailwindcss",
-      "trpc",
-      "turborepo",
-      "typescript",
-      "zod"
-    ],
-    "created_at": "2021-03-22T13:47:42Z",
-    "updated_at": "2026-12-07T20:36:21Z",
-    "pushed_at": "2026-11-13T19:35:07Z",
-    "default_branch": "main",
-    "archived": false,
-    "fork": false,
-    "search_score": 1.0,
-    "matched_topics": [
-      "PostgreSQL"
     ],
     "quality_score": 81.28
   },
@@ -1665,9 +1629,9 @@
     "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
     "html_url": "https://github.com/makeplane/plane",
     "language": "TypeScript",
-    "stars": 63872,
-    "forks": 6649,
-    "open_issues": 1240,
+    "stars": 64240,
+    "forks": 6742,
+    "open_issues": 1289,
     "topics": [
       "boards",
       "bug-tracker",
@@ -1691,8 +1655,8 @@
       "work-management"
     ],
     "created_at": "2022-11-19T12:55:01Z",
-    "updated_at": "2026-12-07T20:32:24Z",
-    "pushed_at": "2026-12-07T21:02:56Z",
+    "updated_at": "2026-12-15T03:41:30Z",
+    "pushed_at": "2026-12-14T16:51:32Z",
     "default_branch": "preview",
     "archived": false,
     "fork": false,
@@ -1701,7 +1665,43 @@
       "Django",
       "PostgreSQL"
     ],
-    "quality_score": 81.22
+    "quality_score": 81.25
+  },
+  {
+    "id": 350360184,
+    "full_name": "calcom/cal.diy",
+    "name": "cal.diy",
+    "owner": "calcom",
+    "description": "Scheduling infrastructure for absolutely everyone.",
+    "html_url": "https://github.com/calcom/cal.diy",
+    "language": "TypeScript",
+    "stars": 50845,
+    "forks": 15919,
+    "open_issues": 1731,
+    "topics": [
+      "next-auth",
+      "nextjs",
+      "open-source",
+      "postgresql",
+      "prisma",
+      "t3-stack",
+      "tailwindcss",
+      "trpc",
+      "turborepo",
+      "typescript",
+      "zod"
+    ],
+    "created_at": "2021-03-22T13:47:42Z",
+    "updated_at": "2026-12-15T03:18:12Z",
+    "pushed_at": "2026-11-13T19:35:07Z",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false,
+    "search_score": 1.0,
+    "matched_topics": [
+      "PostgreSQL"
+    ],
+    "quality_score": 81.25
   },
   {
     "id": 108761645,
@@ -1711,9 +1711,9 @@
     "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
     "html_url": "https://github.com/nocodb/nocodb",
     "language": "TypeScript",
-    "stars": 65695,
-    "forks": 5154,
-    "open_issues": 225,
+    "stars": 65744,
+    "forks": 5150,
+    "open_issues": 224,
     "topics": [
       "airtable",
       "airtable-alternative",
@@ -1731,8 +1731,8 @@
       "swagger"
     ],
     "created_at": "2017-10-29T18:51:48Z",
-    "updated_at": "2026-12-07T20:33:11Z",
-    "pushed_at": "2026-12-07T20:03:49Z",
+    "updated_at": "2026-12-15T03:15:56Z",
+    "pushed_at": "2026-12-14T15:43:45Z",
     "default_branch": "develop",
     "archived": false,
     "fork": false,
@@ -1750,9 +1750,9 @@
     "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
     "html_url": "https://github.com/dani-garcia/vaultwarden",
     "language": "Rust",
-    "stars": 72257,
-    "forks": 3638,
-    "open_issues": 75,
+    "stars": 72614,
+    "forks": 3643,
+    "open_issues": 53,
     "topics": [
       "bitwarden",
       "bitwarden-rs",
@@ -1762,8 +1762,8 @@
       "vaultwarden"
     ],
     "created_at": "2018-02-17T22:40:20Z",
-    "updated_at": "2026-12-07T20:57:22Z",
-    "pushed_at": "2026-12-06T15:52:41Z",
+    "updated_at": "2026-12-15T03:50:52Z",
+    "pushed_at": "2026-12-13T17:19:43Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -1771,7 +1771,7 @@
     "matched_topics": [
       "Docker"
     ],
-    "quality_score": 80.9
+    "quality_score": 80.92
   },
   {
     "id": 7569578,
@@ -1781,9 +1781,9 @@
     "description": "A platform for community discussion. Free, open, simple.",
     "html_url": "https://github.com/discourse/discourse",
     "language": "Ruby",
-    "stars": 48168,
-    "forks": 9061,
-    "open_issues": 332,
+    "stars": 48196,
+    "forks": 9064,
+    "open_issues": 347,
     "topics": [
       "discourse",
       "ember",
@@ -1794,8 +1794,8 @@
       "ruby"
     ],
     "created_at": "2013-01-12T00:25:55Z",
-    "updated_at": "2026-12-07T17:14:04Z",
-    "pushed_at": "2026-12-07T21:04:03Z",
+    "updated_at": "2026-12-15T03:07:13Z",
+    "pushed_at": "2026-12-15T04:07:06Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -1813,9 +1813,9 @@
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "html_url": "https://github.com/metabase/metabase",
     "language": "Clojure",
-    "stars": 50839,
-    "forks": 7114,
-    "open_issues": 4584,
+    "stars": 50940,
+    "forks": 7138,
+    "open_issues": 4623,
     "topics": [
       "analytics",
       "bi",
@@ -1837,8 +1837,8 @@
       "visualization"
     ],
     "created_at": "2015-02-02T19:25:47Z",
-    "updated_at": "2026-12-07T20:40:14Z",
-    "pushed_at": "2026-12-07T21:03:46Z",
+    "updated_at": "2026-12-15T03:15:56Z",
+    "pushed_at": "2026-12-15T03:56:36Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -1846,7 +1846,7 @@
     "matched_topics": [
       "PostgreSQL"
     ],
-    "quality_score": 80.41
+    "quality_score": 80.42
   },
   {
     "id": 172227885,
@@ -1856,9 +1856,9 @@
     "description": "Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose.",
     "html_url": "https://github.com/fastapi/full-stack-fastapi-template",
     "language": "TypeScript",
-    "stars": 46435,
-    "forks": 9255,
-    "open_issues": 14,
+    "stars": 46479,
+    "forks": 9268,
+    "open_issues": 15,
     "topics": [
       "docker",
       "docker-compose",
@@ -1882,8 +1882,8 @@
       "vite"
     ],
     "created_at": "2019-02-23T15:08:34Z",
-    "updated_at": "2026-12-07T18:02:32Z",
-    "pushed_at": "2026-12-05T11:27:48Z",
+    "updated_at": "2026-12-14T23:23:48Z",
+    "pushed_at": "2026-12-09T19:56:14Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -1891,7 +1891,7 @@
     "matched_topics": [
       "FastAPI"
     ],
-    "quality_score": 80.38
+    "quality_score": 80.37
   },
   {
     "id": 63537249,
@@ -1901,16 +1901,16 @@
     "description": "Set up a modern web app by running one command.",
     "html_url": "https://github.com/react/create-react-app",
     "language": "JavaScript",
-    "stars": 103197,
-    "forks": 26790,
-    "open_issues": 2406,
+    "stars": 103189,
+    "forks": 26770,
+    "open_issues": 2405,
     "topics": [
       "build-tools",
       "react",
       "zero-configuration"
     ],
     "created_at": "2016-07-17T14:55:11Z",
-    "updated_at": "2026-12-07T20:56:22Z",
+    "updated_at": "2026-12-15T01:48:07Z",
     "pushed_at": "2025-02-15T01:32:11Z",
     "default_branch": "main",
     "archived": false,
@@ -1919,50 +1919,7 @@
     "matched_topics": [
       "React"
     ],
-    "quality_score": 80.26
-  },
-  {
-    "id": 44662669,
-    "full_name": "dbeaver/dbeaver",
-    "name": "dbeaver",
-    "owner": "dbeaver",
-    "description": "Free universal database tool and SQL client",
-    "html_url": "https://github.com/dbeaver/dbeaver",
-    "language": "Java",
-    "stars": 52641,
-    "forks": 4485,
-    "open_issues": 3349,
-    "topics": [
-      "ai",
-      "database",
-      "databricks",
-      "db2",
-      "dbeaver",
-      "erd",
-      "gui",
-      "java",
-      "jdbc",
-      "mysql",
-      "nosql",
-      "oracle",
-      "postgresql",
-      "redshift",
-      "snowflake",
-      "sql",
-      "sqlite",
-      "sqlserver"
-    ],
-    "created_at": "2015-10-21T08:26:28Z",
-    "updated_at": "2026-12-07T20:55:05Z",
-    "pushed_at": "2026-12-07T18:08:56Z",
-    "default_branch": "devel",
-    "archived": false,
-    "fork": false,
-    "search_score": 1.0,
-    "matched_topics": [
-      "PostgreSQL"
-    ],
-    "quality_score": 79.95
+    "quality_score": 80.21
   },
   {
     "id": 110058856,
@@ -1972,9 +1929,9 @@
     "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.",
     "html_url": "https://github.com/LeCoupa/awesome-cheatsheets",
     "language": "JavaScript",
-    "stars": 46747,
-    "forks": 6677,
-    "open_issues": 137,
+    "stars": 46776,
+    "forks": 6674,
+    "open_issues": 134,
     "topics": [
       "backend",
       "bash",
@@ -1998,8 +1955,8 @@
       "xcode"
     ],
     "created_at": "2017-11-09T02:47:15Z",
-    "updated_at": "2026-12-07T15:20:11Z",
-    "pushed_at": "2026-10-17T14:11:21Z",
+    "updated_at": "2026-12-14T16:21:53Z",
+    "pushed_at": "2026-12-10T15:30:03Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -2007,7 +1964,50 @@
     "matched_topics": [
       "Django"
     ],
-    "quality_score": 79.65
+    "quality_score": 79.97
+  },
+  {
+    "id": 44662669,
+    "full_name": "dbeaver/dbeaver",
+    "name": "dbeaver",
+    "owner": "dbeaver",
+    "description": "Free universal database tool and SQL client",
+    "html_url": "https://github.com/dbeaver/dbeaver",
+    "language": "Java",
+    "stars": 52703,
+    "forks": 4500,
+    "open_issues": 3312,
+    "topics": [
+      "ai",
+      "database",
+      "databricks",
+      "db2",
+      "dbeaver",
+      "erd",
+      "gui",
+      "java",
+      "jdbc",
+      "mysql",
+      "nosql",
+      "oracle",
+      "postgresql",
+      "redshift",
+      "snowflake",
+      "sql",
+      "sqlite",
+      "sqlserver"
+    ],
+    "created_at": "2015-10-21T08:26:28Z",
+    "updated_at": "2026-12-15T03:08:06Z",
+    "pushed_at": "2026-12-14T22:37:14Z",
+    "default_branch": "devel",
+    "archived": false,
+    "fork": false,
+    "search_score": 1.0,
+    "matched_topics": [
+      "PostgreSQL"
+    ],
+    "quality_score": 79.95
   },
   {
     "id": 873328,
@@ -2017,9 +2017,9 @@
     "description": "Developer-first error tracking and performance monitoring",
     "html_url": "https://github.com/getsentry/sentry",
     "language": "Python",
-    "stars": 45951,
-    "forks": 5005,
-    "open_issues": 2337,
+    "stars": 45995,
+    "forks": 5008,
+    "open_issues": 2368,
     "topics": [
       "apm",
       "crash-reporting",
@@ -2038,8 +2038,8 @@
       "tag-production"
     ],
     "created_at": "2010-08-30T22:06:41Z",
-    "updated_at": "2026-12-07T17:14:07Z",
-    "pushed_at": "2026-12-07T21:03:19Z",
+    "updated_at": "2026-12-15T00:34:39Z",
+    "pushed_at": "2026-12-15T04:05:03Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -2057,9 +2057,9 @@
     "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
     "html_url": "https://github.com/paperless-ngx/paperless-ngx",
     "language": "Python",
-    "stars": 49048,
-    "forks": 3496,
-    "open_issues": 6,
+    "stars": 49319,
+    "forks": 3533,
+    "open_issues": 3,
     "topics": [
       "ai",
       "angular",
@@ -2075,8 +2075,8 @@
       "pdf"
     ],
     "created_at": "2022-02-12T21:56:52Z",
-    "updated_at": "2026-12-07T20:33:56Z",
-    "pushed_at": "2026-12-07T19:15:06Z",
+    "updated_at": "2026-12-15T03:41:32Z",
+    "pushed_at": "2026-12-15T02:51:35Z",
     "default_branch": "dev",
     "archived": false,
     "fork": false,
@@ -2084,7 +2084,7 @@
     "matched_topics": [
       "Django"
     ],
-    "quality_score": 79.35
+    "quality_score": 79.38
   },
   {
     "id": 7613257,
@@ -2094,9 +2094,9 @@
     "description": "A browser automation framework and ecosystem.",
     "html_url": "https://github.com/SeleniumHQ/selenium",
     "language": "Java",
-    "stars": 34623,
-    "forks": 8743,
-    "open_issues": 203,
+    "stars": 34660,
+    "forks": 8749,
+    "open_issues": 195,
     "topics": [
       "dotnet",
       "java",
@@ -2108,8 +2108,8 @@
       "webdriver"
     ],
     "created_at": "2013-01-14T21:40:56Z",
-    "updated_at": "2026-12-07T19:12:19Z",
-    "pushed_at": "2026-12-07T14:01:20Z",
+    "updated_at": "2026-12-14T22:47:45Z",
+    "pushed_at": "2026-12-15T00:42:50Z",
     "default_branch": "trunk",
     "archived": false,
     "fork": false,
@@ -2120,35 +2120,6 @@
     "quality_score": 79.18
   },
   {
-    "id": 1431547,
-    "full_name": "encode/django-rest-framework",
-    "name": "django-rest-framework",
-    "owner": "encode",
-    "description": "Web APIs for Django. 🎸",
-    "html_url": "https://github.com/encode/django-rest-framework",
-    "language": "Python",
-    "stars": 30343,
-    "forks": 7116,
-    "open_issues": 57,
-    "topics": [
-      "api",
-      "django",
-      "python",
-      "rest"
-    ],
-    "created_at": "2011-03-02T17:13:56Z",
-    "updated_at": "2026-12-07T20:28:46Z",
-    "pushed_at": "2026-12-03T18:27:56Z",
-    "default_branch": "main",
-    "archived": false,
-    "fork": false,
-    "search_score": 1.0,
-    "matched_topics": [
-      "Django"
-    ],
-    "quality_score": 78.37
-  },
-  {
     "id": 21484781,
     "full_name": "jumpserver/jumpserver",
     "name": "jumpserver",
@@ -2156,9 +2127,9 @@
     "description": "JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databases, websites, RemoteApp, VirtualApp, and more.",
     "html_url": "https://github.com/jumpserver/jumpserver",
     "language": "Python",
-    "stars": 32097,
-    "forks": 5842,
-    "open_issues": 61,
+    "stars": 32138,
+    "forks": 5844,
+    "open_issues": 36,
     "topics": [
       "ai",
       "bastion-host",
@@ -2173,8 +2144,8 @@
       "terminal"
     ],
     "created_at": "2014-07-04T03:54:59Z",
-    "updated_at": "2026-12-07T11:35:17Z",
-    "pushed_at": "2026-12-07T10:59:19Z",
+    "updated_at": "2026-12-15T02:46:34Z",
+    "pushed_at": "2026-12-15T03:43:47Z",
     "default_branch": "dev",
     "archived": false,
     "fork": false,
@@ -2185,6 +2156,35 @@
     "quality_score": 78.36
   },
   {
+    "id": 1431547,
+    "full_name": "encode/django-rest-framework",
+    "name": "django-rest-framework",
+    "owner": "encode",
+    "description": "Web APIs for Django. 🎸",
+    "html_url": "https://github.com/encode/django-rest-framework",
+    "language": "Python",
+    "stars": 30268,
+    "forks": 7121,
+    "open_issues": 65,
+    "topics": [
+      "api",
+      "django",
+      "python",
+      "rest"
+    ],
+    "created_at": "2011-03-02T17:13:56Z",
+    "updated_at": "2026-12-14T18:24:39Z",
+    "pushed_at": "2026-12-09T14:48:32Z",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false,
+    "search_score": 1.0,
+    "matched_topics": [
+      "Django"
+    ],
+    "quality_score": 78.35
+  },
+  {
     "id": 837911756,
     "full_name": "feder-cr/Jobs_Applier_AI_Agent",
     "name": "Jobs_Applier_AI_Agent",
@@ -2192,9 +2192,9 @@
     "description": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
     "html_url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
     "language": "Python",
-    "stars": 32763,
-    "forks": 4784,
-    "open_issues": 3,
+    "stars": 32852,
+    "forks": 4791,
+    "open_issues": 2,
     "topics": [
       "agentic-ai",
       "ai-agent",
@@ -2218,8 +2218,8 @@
       "terminal-app"
     ],
     "created_at": "2024-08-04T12:15:06Z",
-    "updated_at": "2026-12-07T19:56:38Z",
-    "pushed_at": "2026-12-02T05:30:55Z",
+    "updated_at": "2026-12-15T01:07:29Z",
+    "pushed_at": "2026-12-10T19:22:42Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -2227,7 +2227,7 @@
     "matched_topics": [
       "Python automation"
     ],
-    "quality_score": 78.14
+    "quality_score": 78.16
   },
   {
     "id": 756289095,
@@ -2237,8 +2237,8 @@
     "description": "Automate the process of making money online.",
     "html_url": "https://github.com/FujiwaraChoki/MoneyPrinterV2",
     "language": "Python",
-    "stars": 32679,
-    "forks": 3488,
+    "stars": 32714,
+    "forks": 3492,
     "open_issues": 97,
     "topics": [
       "automation",
@@ -2251,7 +2251,7 @@
       "youtube"
     ],
     "created_at": "2024-02-12T11:20:42Z",
-    "updated_at": "2026-12-07T19:42:00Z",
+    "updated_at": "2026-12-15T03:40:14Z",
     "pushed_at": "2026-09-15T22:35:17Z",
     "default_branch": "main",
     "archived": false,
@@ -2260,7 +2260,7 @@
     "matched_topics": [
       "Python automation"
     ],
-    "quality_score": 77.19
+    "quality_score": 77.14
   },
   {
     "id": 16479108,
@@ -2270,9 +2270,9 @@
     "description": "A Django content management system focused on flexibility and user experience",
     "html_url": "https://github.com/wagtail/wagtail",
     "language": "Python",
-    "stars": 20794,
-    "forks": 4750,
-    "open_issues": 1021,
+    "stars": 20744,
+    "forks": 4766,
+    "open_issues": 1039,
     "topics": [
       "cms",
       "django",
@@ -2281,8 +2281,8 @@
       "wagtail"
     ],
     "created_at": "2014-02-03T12:41:59Z",
-    "updated_at": "2026-12-07T20:39:03Z",
-    "pushed_at": "2026-12-07T18:48:22Z",
+    "updated_at": "2026-12-15T03:20:24Z",
+    "pushed_at": "2026-12-11T19:54:32Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -2290,7 +2290,7 @@
     "matched_topics": [
       "Django"
     ],
-    "quality_score": 76.39
+    "quality_score": 76.36
   },
   {
     "id": 33702544,
@@ -2300,9 +2300,9 @@
     "description": "Data Apps & Dashboards for Python. No JavaScript Required.",
     "html_url": "https://github.com/plotly/dash",
     "language": "Python",
-    "stars": 24526,
-    "forks": 2369,
-    "open_issues": 417,
+    "stars": 24541,
+    "forks": 2373,
+    "open_issues": 423,
     "topics": [
       "ai",
       "bioinformatics",
@@ -2324,8 +2324,8 @@
       "web-app"
     ],
     "created_at": "2015-04-10T01:53:08Z",
-    "updated_at": "2026-12-07T09:27:59Z",
-    "pushed_at": "2026-12-07T17:16:23Z",
+    "updated_at": "2026-12-14T19:54:28Z",
+    "pushed_at": "2026-12-14T18:12:19Z",
     "default_branch": "dev",
     "archived": false,
     "fork": false,
@@ -2343,9 +2343,9 @@
     "description": "The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free: https://netboxlabs.com/products/free-netbox-cloud/",
     "html_url": "https://github.com/netbox-community/netbox",
     "language": "Python",
-    "stars": 22048,
-    "forks": 3224,
-    "open_issues": 267,
+    "stars": 22099,
+    "forks": 3228,
+    "open_issues": 259,
     "topics": [
       "cabling",
       "dcim",
@@ -2358,8 +2358,8 @@
       "python"
     ],
     "created_at": "2016-02-29T14:15:46Z",
-    "updated_at": "2026-12-07T17:22:31Z",
-    "pushed_at": "2026-12-07T20:56:30Z",
+    "updated_at": "2026-12-15T01:29:50Z",
+    "pushed_at": "2026-12-14T23:22:17Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -2367,7 +2367,7 @@
     "matched_topics": [
       "Django"
     ],
-    "quality_score": 76.12
+    "quality_score": 76.13
   },
   {
     "id": 425387994,
@@ -2377,9 +2377,9 @@
     "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
     "html_url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
     "language": "Python",
-    "stars": 21798,
-    "forks": 3026,
-    "open_issues": 1,
+    "stars": 21926,
+    "forks": 3045,
+    "open_issues": 5,
     "topics": [
       "crawler",
       "data-collection",
@@ -2402,7 +2402,7 @@
       "web-scraping"
     ],
     "created_at": "2021-11-07T01:35:09Z",
-    "updated_at": "2026-12-07T20:17:01Z",
+    "updated_at": "2026-12-15T03:38:44Z",
     "pushed_at": "2026-12-06T07:26:04Z",
     "default_branch": "main",
     "archived": false,
@@ -2411,7 +2411,7 @@
     "matched_topics": [
       "FastAPI"
     ],
-    "quality_score": 75.98
+    "quality_score": 75.96
   },
   {
     "id": 655413331,
@@ -2421,9 +2421,9 @@
     "description": "⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。",
     "html_url": "https://github.com/Zeyi-Lin/HivisionIDPhotos",
     "language": "Python",
-    "stars": 21825,
-    "forks": 2545,
-    "open_issues": 106,
+    "stars": 21852,
+    "forks": 2551,
+    "open_issues": 107,
     "topics": [
       "cnn",
       "demo",
@@ -2439,7 +2439,7 @@
       "unet"
     ],
     "created_at": "2023-06-18T20:17:56Z",
-    "updated_at": "2026-12-07T20:39:29Z",
+    "updated_at": "2026-12-14T23:37:18Z",
     "pushed_at": "2026-07-03T04:12:11Z",
     "default_branch": "master",
     "archived": false,
@@ -2448,7 +2448,7 @@
     "matched_topics": [
       "FastAPI"
     ],
-    "quality_score": 74.69
+    "quality_score": 74.65
   },
   {
     "id": 256401220,
@@ -2458,9 +2458,9 @@
     "description": "Learn ML engineering for free in 4 months! Register here 👇🏼",
     "html_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
     "language": "Jupyter Notebook",
-    "stars": 15074,
-    "forks": 3330,
-    "open_issues": 35,
+    "stars": 15088,
+    "forks": 3343,
+    "open_issues": 39,
     "topics": [
       "course",
       "deployment",
@@ -2472,8 +2472,8 @@
       "tensorflow"
     ],
     "created_at": "2020-04-17T04:29:23Z",
-    "updated_at": "2026-12-07T20:32:25Z",
-    "pushed_at": "2026-12-07T11:35:04Z",
+    "updated_at": "2026-12-14T20:07:15Z",
+    "pushed_at": "2026-12-10T20:05:57Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -2481,7 +2481,7 @@
     "matched_topics": [
       "FastAPI"
     ],
-    "quality_score": 74.67
+    "quality_score": 74.65
   },
   {
     "id": 273499522,
@@ -2491,9 +2491,9 @@
     "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
     "html_url": "https://github.com/radix-ui/primitives",
     "language": "TypeScript",
-    "stars": 19817,
-    "forks": 1367,
-    "open_issues": 306,
+    "stars": 19794,
+    "forks": 1377,
+    "open_issues": 250,
     "topics": [
       "accessibility",
       "colors",
@@ -2506,8 +2506,8 @@
       "ui-kit"
     ],
     "created_at": "2020-06-19T13:23:22Z",
-    "updated_at": "2026-12-07T14:16:28Z",
-    "pushed_at": "2026-12-07T20:10:16Z",
+    "updated_at": "2026-12-15T02:36:13Z",
+    "pushed_at": "2026-12-13T23:56:51Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -2525,9 +2525,9 @@
     "description": "Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA...",
     "html_url": "https://github.com/mouredev/Hello-Python",
     "language": "Python",
-    "stars": 38213,
-    "forks": 2354,
-    "open_issues": 68,
+    "stars": 38266,
+    "forks": 2355,
+    "open_issues": 25,
     "topics": [
       "backend",
       "chatgpt",
@@ -2545,7 +2545,7 @@
       "tutorial"
     ],
     "created_at": "2022-08-03T17:14:53Z",
-    "updated_at": "2026-12-07T20:47:37Z",
+    "updated_at": "2026-12-15T03:35:51Z",
     "pushed_at": "2025-08-11T12:00:01Z",
     "default_branch": "main",
     "archived": false,
@@ -2554,7 +2554,7 @@
     "matched_topics": [
       "FastAPI"
     ],
-    "quality_score": 74.55
+    "quality_score": 74.5
   },
   {
     "id": 28748255,
@@ -2564,8 +2564,8 @@
     "description": "✨ A beautiful, responsive, highly customizable and accessible (WAI-ARIA) replacement for JavaScript's popup boxes. Zero dependencies. 🇺🇦🇪🇺",
     "html_url": "https://github.com/sweetalert2/sweetalert2",
     "language": "JavaScript",
-    "stars": 18097,
-    "forks": 1614,
+    "stars": 18102,
+    "forks": 1615,
     "open_issues": 5,
     "topics": [
       "accessible",
@@ -2586,8 +2586,8 @@
       "wai-aria"
     ],
     "created_at": "2015-01-03T16:15:52Z",
-    "updated_at": "2026-12-07T11:40:04Z",
-    "pushed_at": "2026-11-24T13:38:12Z",
+    "updated_at": "2026-12-14T21:08:06Z",
+    "pushed_at": "2026-12-14T21:05:22Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -2595,7 +2595,7 @@
     "matched_topics": [
       "React accessibility"
     ],
-    "quality_score": 74.35
+    "quality_score": 74.44
   },
   {
     "id": 295992065,
@@ -2605,9 +2605,9 @@
     "description": "Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.",
     "html_url": "https://github.com/tailwindlabs/headlessui",
     "language": "TypeScript",
-    "stars": 28848,
-    "forks": 1224,
-    "open_issues": 129,
+    "stars": 28866,
+    "forks": 1226,
+    "open_issues": 133,
     "topics": [
       "a11y",
       "accessibility",
@@ -2619,7 +2619,7 @@
       "vue"
     ],
     "created_at": "2020-09-16T09:53:09Z",
-    "updated_at": "2026-12-07T15:25:59Z",
+    "updated_at": "2026-12-14T17:36:29Z",
     "pushed_at": "2026-04-13T16:12:31Z",
     "default_branch": "main",
     "archived": false,
@@ -2628,7 +2628,7 @@
     "matched_topics": [
       "React accessibility"
     ],
-    "quality_score": 74.27
+    "quality_score": 74.23
   },
   {
     "id": 208362715,
@@ -2638,9 +2638,9 @@
     "description": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.",
     "html_url": "https://github.com/adobe/react-spectrum",
     "language": "TypeScript",
-    "stars": 16116,
-    "forks": 1675,
-    "open_issues": 716,
+    "stars": 16139,
+    "forks": 1689,
+    "open_issues": 734,
     "topics": [
       "accessibility",
       "design-systems",
@@ -2650,8 +2650,8 @@
       "wai-aria"
     ],
     "created_at": "2019-09-13T23:32:51Z",
-    "updated_at": "2026-12-07T19:06:36Z",
-    "pushed_at": "2026-12-07T19:57:23Z",
+    "updated_at": "2026-12-15T03:22:32Z",
+    "pushed_at": "2026-12-15T01:50:09Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -2659,7 +2659,7 @@
     "matched_topics": [
       "React accessibility"
     ],
-    "quality_score": 74.04
+    "quality_score": 74.05
   },
   {
     "id": 399495186,
@@ -2669,9 +2669,9 @@
     "description": "SQL databases in Python, designed for simplicity, compatibility, and robustness.",
     "html_url": "https://github.com/fastapi/sqlmodel",
     "language": "Python",
-    "stars": 18825,
-    "forks": 905,
-    "open_issues": 55,
+    "stars": 18810,
+    "forks": 906,
+    "open_issues": 53,
     "topics": [
       "fastapi",
       "json",
@@ -2682,8 +2682,8 @@
       "sqlalchemy"
     ],
     "created_at": "2021-08-24T14:26:53Z",
-    "updated_at": "2026-12-07T20:41:51Z",
-    "pushed_at": "2026-12-05T11:27:39Z",
+    "updated_at": "2026-12-15T03:28:50Z",
+    "pushed_at": "2026-12-09T14:29:42Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -2691,7 +2691,7 @@
     "matched_topics": [
       "FastAPI"
     ],
-    "quality_score": 73.83
+    "quality_score": 73.8
   },
   {
     "id": 522822986,
@@ -2701,15 +2701,15 @@
     "description": "FastAPI Best Practices and Conventions we used at our startup",
     "html_url": "https://github.com/zhanymkanov/fastapi-best-practices",
     "language": null,
-    "stars": 18381,
-    "forks": 1336,
+    "stars": 18403,
+    "forks": 1338,
     "open_issues": 17,
     "topics": [
       "best-practices",
       "fastapi"
     ],
     "created_at": "2022-08-09T06:03:38Z",
-    "updated_at": "2026-12-07T18:16:23Z",
+    "updated_at": "2026-12-14T21:47:40Z",
     "pushed_at": "2026-08-27T12:54:52Z",
     "default_branch": "master",
     "archived": false,
@@ -2718,7 +2718,7 @@
     "matched_topics": [
       "FastAPI"
     ],
-    "quality_score": 73.56
+    "quality_score": 73.51
   },
   {
     "id": 1778471,
@@ -2729,8 +2729,8 @@
     "html_url": "https://github.com/postmanlabs/httpbin",
     "language": "Python",
     "stars": 13637,
-    "forks": 1921,
-    "open_issues": 1,
+    "forks": 1918,
+    "open_issues": 2,
     "topics": [
       "api",
       "http",
@@ -2742,7 +2742,7 @@
       "testing"
     ],
     "created_at": "2011-05-20T21:14:01Z",
-    "updated_at": "2026-12-07T11:54:02Z",
+    "updated_at": "2026-12-15T02:12:03Z",
     "pushed_at": "2026-11-16T22:05:17Z",
     "default_branch": "master",
     "archived": false,
@@ -2751,7 +2751,7 @@
     "matched_topics": [
       "Flask"
     ],
-    "quality_score": 73.42
+    "quality_score": 73.37
   },
   {
     "id": 56315715,
@@ -2761,8 +2761,8 @@
     "description": "Mobile-first, accessible components for React Native & Web to build consistent UI across Android, iOS and Web.",
     "html_url": "https://github.com/GeekyAnts/NativeBase",
     "language": "TypeScript",
-    "stars": 20361,
-    "forks": 2377,
+    "stars": 20360,
+    "forks": 2376,
     "open_issues": 377,
     "topics": [
       "android",
@@ -2776,7 +2776,7 @@
       "ui-components"
     ],
     "created_at": "2016-04-15T11:37:23Z",
-    "updated_at": "2026-12-07T06:24:40Z",
+    "updated_at": "2026-12-15T03:12:01Z",
     "pushed_at": "2026-01-31T17:46:33Z",
     "default_branch": "master",
     "archived": false,
@@ -2785,7 +2785,7 @@
     "matched_topics": [
       "React accessibility"
     ],
-    "quality_score": 73.28
+    "quality_score": 73.23
   },
   {
     "id": 979480,
@@ -2795,8 +2795,8 @@
     "description": "a small, expressive orm -- supports postgresql, mysql, sqlite, now with asyncio",
     "html_url": "https://github.com/coleifer/peewee",
     "language": "Python",
-    "stars": 12015,
-    "forks": 1397,
+    "stars": 12017,
+    "forks": 1399,
     "open_issues": 0,
     "topics": [
       "asyncio",
@@ -2809,8 +2809,8 @@
       "sqlite"
     ],
     "created_at": "2010-10-11T20:14:11Z",
-    "updated_at": "2026-12-02T11:09:43Z",
-    "pushed_at": "2026-12-06T16:25:05Z",
+    "updated_at": "2026-12-14T12:03:47Z",
+    "pushed_at": "2026-12-14T03:52:43Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -2828,9 +2828,9 @@
     "description": "A curated list of awesome Flask resources and plugins",
     "html_url": "https://github.com/humiaozuzu/awesome-flask",
     "language": null,
-    "stars": 12813,
-    "forks": 1564,
-    "open_issues": 27,
+    "stars": 12816,
+    "forks": 1567,
+    "open_issues": 28,
     "topics": [
       "awesome",
       "awesome-list",
@@ -2839,7 +2839,7 @@
       "python"
     ],
     "created_at": "2014-03-08T07:54:36Z",
-    "updated_at": "2026-12-07T01:44:13Z",
+    "updated_at": "2026-12-13T19:51:41Z",
     "pushed_at": "2026-08-17T02:06:31Z",
     "default_branch": "main",
     "archived": false,
@@ -2848,7 +2848,7 @@
     "matched_topics": [
       "Flask"
     ],
-    "quality_score": 72.28
+    "quality_score": 72.23
   },
   {
     "id": 15246993,
@@ -2858,7 +2858,7 @@
     "description": "Guide your users through a tour of your app",
     "html_url": "https://github.com/shipshapecode/shepherd",
     "language": "JavaScript",
-    "stars": 13845,
+    "stars": 13846,
     "forks": 657,
     "open_issues": 22,
     "topics": [
@@ -2877,8 +2877,8 @@
       "walkthrough"
     ],
     "created_at": "2013-12-17T06:30:27Z",
-    "updated_at": "2026-12-07T09:23:16Z",
-    "pushed_at": "2026-11-23T10:05:50Z",
+    "updated_at": "2026-12-14T13:09:30Z",
+    "pushed_at": "2026-12-14T10:08:31Z",
     "default_branch": "main",
     "archived": false,
     "fork": false,
@@ -2886,7 +2886,7 @@
     "matched_topics": [
       "React accessibility"
     ],
-    "quality_score": 72.13
+    "quality_score": 72.22
   },
   {
     "id": 762289766,
@@ -2896,9 +2896,9 @@
     "description": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
     "html_url": "https://github.com/mui/base-ui",
     "language": "TypeScript",
-    "stars": 11587,
-    "forks": 654,
-    "open_issues": 476,
+    "stars": 11641,
+    "forks": 670,
+    "open_issues": 527,
     "topics": [
       "accessibility",
       "base-ui",
@@ -2910,8 +2910,8 @@
       "wai-aria"
     ],
     "created_at": "2024-02-23T13:23:54Z",
-    "updated_at": "2026-12-07T17:07:41Z",
-    "pushed_at": "2026-12-07T18:15:25Z",
+    "updated_at": "2026-12-15T00:15:37Z",
+    "pushed_at": "2026-12-15T01:21:26Z",
     "default_branch": "master",
     "archived": false,
     "fork": false,
@@ -2919,7 +2919,52 @@
     "matched_topics": [
       "React accessibility"
     ],
-    "quality_score": 71.52
+    "quality_score": 71.57
+  },
+  {
+    "id": 814882742,
+    "full_name": "iib0011/omni-tools",
+    "name": "omni-tools",
+    "owner": "iib0011",
+    "description": "Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utilities right from your browser!",
+    "html_url": "https://github.com/iib0011/omni-tools",
+    "language": "TypeScript",
+    "stars": 10904,
+    "forks": 796,
+    "open_issues": 112,
+    "topics": [
+      "alternative",
+      "converter",
+      "data-manipulation",
+      "developer-tools",
+      "devtools",
+      "frontend",
+      "good-first-issue",
+      "image-manipulation",
+      "image-processing",
+      "javascript",
+      "pdf-manipulation",
+      "productivity",
+      "react",
+      "self-hosted",
+      "swissarmyknife",
+      "tools",
+      "typescript",
+      "video-manipulation",
+      "webapp",
+      "website"
+    ],
+    "created_at": "2024-06-13T23:06:42Z",
+    "updated_at": "2026-12-15T03:27:21Z",
+    "pushed_at": "2026-12-07T18:54:05Z",
+    "default_branch": "main",
+    "archived": false,
+    "fork": false,
+    "search_score": 1.0,
+    "matched_topics": [
+      "React accessibility"
+    ],
+    "quality_score": 71.49
   },
   {
     "id": 240315046,
@@ -2929,9 +2974,9 @@
     "description": "☁️ Build multimodal AI applications with cloud-native stack",
     "html_url": "https://github.com/jina-ai/serve",
     "language": "Python",
-    "stars": 21847,
-    "forks": 2232,
-    "open_issues": 25,
+    "stars": 21848,
+    "forks": 2230,
+    "open_issues": 26,
     "topics": [
       "cloud-native",
       "cncf",
@@ -2955,7 +3000,7 @@
       "prometheus"
     ],
     "created_at": "2020-02-13T17:04:44Z",
-    "updated_at": "2026-12-07T06:58:32Z",
+    "updated_at": "2026-12-15T02:35:08Z",
     "pushed_at": "2025-03-24T13:59:54Z",
     "default_branch": "master",
     "archived": false,
@@ -2964,7 +3009,7 @@
     "matched_topics": [
       "FastAPI"
     ],
-    "quality_score": 71.33
+    "quality_score": 71.28
   },
   {
     "id": 109004193,
@@ -2974,8 +3019,8 @@
     "description": "People tracker on the Internet: OSINT analysis and research tool by Jose Pino",
     "html_url": "https://github.com/jofpin/trape",
     "language": "Python",
-    "stars": 9094,
-    "forks": 1365,
+    "stars": 9101,
+    "forks": 1366,
     "open_issues": 255,
     "topics": [
       "flask",
@@ -2992,7 +3037,7 @@
       "tracking"
     ],
     "created_at": "2017-10-31T14:03:57Z",
-    "updated_at": "2026-12-07T07:36:38Z",
+    "updated_at": "2026-12-14T23:51:03Z",
     "pushed_at": "2024-06-20T19:04:00Z",
     "default_branch": "master",
     "archived": false,
@@ -3001,41 +3046,7 @@
     "matched_topics": [
       "Flask"
     ],
-    "quality_score": 65.37
-  },
-  {
-    "id": 60664534,
-    "full_name": "clauderic/react-sortable-hoc",
-    "name": "react-sortable-hoc",
-    "owner": "clauderic",
-    "description": "A set of higher-order components to turn any list into an animated, accessible and touch-friendly sortable list✌️",
-    "html_url": "https://github.com/clauderic/react-sortable-hoc",
-    "language": "JavaScript",
-    "stars": 10874,
-    "forks": 954,
-    "open_issues": 289,
-    "topics": [
-      "drag-and-drop",
-      "dragging",
-      "front-end",
-      "grid",
-      "higher-order-component",
-      "javascript",
-      "react",
-      "sortable",
-      "sorting"
-    ],
-    "created_at": "2016-06-08T03:11:35Z",
-    "updated_at": "2026-12-06T13:46:49Z",
-    "pushed_at": "2023-09-13T09:49:18Z",
-    "default_branch": "master",
-    "archived": false,
-    "fork": false,
-    "search_score": 1.0,
-    "matched_topics": [
-      "React accessibility"
-    ],
-    "quality_score": 63.68
+    "quality_score": 65.32
   },
   {
     "id": 50063252,
@@ -3045,9 +3056,9 @@
     "description": "Serverless Python",
     "html_url": "https://github.com/Miserlou/Zappa",
     "language": "Python",
-    "stars": 11804,
+    "stars": 11801,
     "forks": 1164,
-    "open_issues": 685,
+    "open_issues": 684,
     "topics": [
       "api-gateway",
       "aws-lambda",
@@ -3062,7 +3073,7 @@
       "zappa"
     ],
     "created_at": "2016-01-20T21:57:04Z",
-    "updated_at": "2026-12-07T03:35:34Z",
+    "updated_at": "2026-12-13T07:22:14Z",
     "pushed_at": "2023-03-23T13:59:31Z",
     "default_branch": "master",
     "archived": false,
@@ -3071,7 +3082,7 @@
     "matched_topics": [
       "Flask"
     ],
-    "quality_score": 63.06
+    "quality_score": 63.01
   },
   {
     "id": 737898780,
@@ -3081,8 +3092,8 @@
     "description": "The personal finance app for everyone",
     "html_url": "https://github.com/maybe-finance/maybe",
     "language": "Ruby",
-    "stars": 54167,
-    "forks": 5666,
+    "stars": 54156,
+    "forks": 5655,
     "open_issues": 0,
     "topics": [
       "finance",
@@ -3095,7 +3106,7 @@
       "turbo"
     ],
     "created_at": "2024-01-01T22:23:46Z",
-    "updated_at": "2026-12-07T18:00:15Z",
+    "updated_at": "2026-12-15T03:11:09Z",
     "pushed_at": "2025-07-24T22:20:44Z",
     "default_branch": "main",
     "archived": true,
@@ -3104,7 +3115,7 @@
     "matched_topics": [
       "PostgreSQL"
     ],
-    "quality_score": 19.23
+    "quality_score": 19.22
   },
   {
     "id": 99761907,
@@ -3114,8 +3125,8 @@
     "description": "Beautiful and accessible drag and drop for lists with React",
     "html_url": "https://github.com/atlassian/react-beautiful-dnd",
     "language": "JavaScript",
-    "stars": 33870,
-    "forks": 2680,
+    "stars": 33863,
+    "forks": 2682,
     "open_issues": 642,
     "topics": [
       "dnd",
@@ -3126,7 +3137,7 @@
       "sortable"
     ],
     "created_at": "2017-08-09T03:37:15Z",
-    "updated_at": "2026-12-07T19:10:33Z",
+    "updated_at": "2026-12-15T01:47:59Z",
     "pushed_at": "2025-08-18T04:35:31Z",
     "default_branch": "master",
     "archived": true,
@@ -3135,7 +3146,7 @@
     "matched_topics": [
       "React accessibility"
     ],
-    "quality_score": 18.57
+    "quality_score": 18.56
   },
   {
     "id": 235434204,
@@ -3145,8 +3156,8 @@
     "description": "A self-hosted, ad-free, privacy-respecting metasearch engine",
     "html_url": "https://github.com/benbusby/whoogle-search",
     "language": "Python",
-    "stars": 11548,
-    "forks": 1042,
+    "stars": 11544,
+    "forks": 1040,
     "open_issues": 1,
     "topics": [
       "adblock",
@@ -3162,7 +3173,7 @@
       "search-engine"
     ],
     "created_at": "2020-01-21T20:22:33Z",
-    "updated_at": "2026-12-07T19:17:11Z",
+    "updated_at": "2026-12-14T23:55:52Z",
     "pushed_at": "2026-08-14T14:12:30Z",
     "default_branch": "main",
     "archived": true,
@@ -3171,6 +3182,6 @@
     "matched_topics": [
       "Flask"
     ],
-    "quality_score": 17.83
+    "quality_score": 17.82
   }
 ]
